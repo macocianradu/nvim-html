@@ -17,8 +17,4 @@ M.defaults = {
   },
 }
 
-function M.merge(opts)
-  return vim.tbl_deep_extend("force", {}, M.defaults, opts or {})
-end
-
 return M
